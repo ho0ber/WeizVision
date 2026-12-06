@@ -1,0 +1,7 @@
+## Interface: 16001
+## Title: WeizVision
+## Notes: Shift+click a player in the WeizForever or WorldPVP list to cast Mind Vision on them.
+## Version: 0.1.1
+## OptionalDeps: WeizForever, WorldPVP
+
+WeizVision.lua
